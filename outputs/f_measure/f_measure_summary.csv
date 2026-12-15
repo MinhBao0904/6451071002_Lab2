@@ -1,0 +1,7 @@
+Example and model,Macro F1,Weighted F1
+Toy sales / CART,0.4,0.5333333333333333
+Toy sales / Naive Bayes,0.25,0.3333333333333333
+Sentiment / CART,0.13333333333333333,0.2
+Sentiment / Naive Bayes,1.0,1.0
+Credit risk / CART predictions transcribed from PDF,0.4,0.5333333333333333
+Credit risk / Naive Bayes predictions transcribed from PDF,0.25,0.3333333333333333
